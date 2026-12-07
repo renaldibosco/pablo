@@ -1,5 +1,10 @@
 # Pablo's IDE
 
+![platform](https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android) ![boards](https://img.shields.io/badge/boards-Arduino_·_ESP32_·_Pico_·_Pi-00979D?style=flat-square&logo=arduino) ![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+
+**[⬇ Download PablosIDE.apk](https://github.com/renaldibosco/pablo/releases/latest/download/PablosIDE.apk)**
+
+
 All-in-one maker app for Arduino, ESP32, ESP8266, Raspberry Pi Pico and Raspberry Pi projects:
 **blueprint → parts → pins → wiring → power → checks**, all generated from real board pinouts and real module specs.
 
@@ -19,3 +24,8 @@ All-in-one maker app for Arduino, ESP32, ESP8266, Raspberry Pi Pico and Raspberr
 
 ## Build
 `npm ci && node test/run.mjs` checks every project on every board. Pushing to `main` builds a signed APK with GitHub Actions.
+
+---
+
+**Author:** Paul Renaldi · B.Sc. Biotechnology, Arignar Anna College (Arts & Science), Krishnagiri · [GitHub](https://github.com/renaldibosco)  
+**License:** MIT, see [LICENSE](LICENSE).
